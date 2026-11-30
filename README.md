@@ -16,3 +16,4 @@ Four fictional hospitals have analyzed **2,400 synthetic patient records**.
 5. Publish your four project files in a **public GitHub repository** with the commit history visible. Complete the teacher's **Google Form** to submit your assignment.
 
 *All patient data and treatments are fictional. Observational results do not establish treatment efficacy.*
+The scientific graph is included directly in index.html.
