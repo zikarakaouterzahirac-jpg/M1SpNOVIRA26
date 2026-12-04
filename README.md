@@ -17,3 +17,8 @@ Four fictional hospitals have analyzed **2,400 synthetic patient records**.
 
 *All patient data and treatments are fictional. Observational results do not establish treatment efficacy.*
 The scientific graph is included directly in index.html.
+
+## Git workflow
+- Initial project files committed.
+- Scientific graph changes recorded in Git history.
+- GitHub profile and repository links added to index.html.
